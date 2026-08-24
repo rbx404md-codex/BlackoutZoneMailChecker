@@ -18,7 +18,7 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 BOT_TOKEN = "8882043243:AAF8tMF5iRahflh-G6Hj4Hh42IfTs3OFTqI"
 bot = telebot.TeleBot(BOT_TOKEN)
 
-MY_SIGNATURE = "@robiulxxxxxxx"
+MY_SIGNATURE = "@RBX404"
 TELEGRAM_CHANNEL = "https://t.me/BlackoutZoneRBX404"
 FORCED_CHANNEL = "@BlackoutZoneRBX404"
 DEVELOPER_ID = 7294948308
@@ -951,7 +951,7 @@ def referral_info_callback(call):
         save_data()
     else:
         code = [k for k, v in referral_codes.items() if v == user_id][0]
-    bot_username = "roblox_rbx404_bot"  # আপনার বটের ইউজারনেম দিন
+    bot_username = "BlackoutZoneCheckerBot"  # আপনার বটের ইউজারনেম দিন
     link = f"https://t.me/{bot_username}?start={code}"
     points = referral_points.get(user_id, 0)
     try:
